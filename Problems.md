@@ -9,7 +9,7 @@ pipenv install –dev
 
 ## Docker
 ### VSCode 
-Terminal can't run docker image (especially windows)
+Terminal can't run docker image (on windows)
 * **Solution**: workaround with git bash or with ubuntu 
 
 ## Testing
