@@ -89,7 +89,8 @@ Listener, as the name suggests, listens for incoming messages from other compone
 
 ## AI
 > `expected value = life-time value of lead x probability of the lead becoming a customer`
-> AI models needed that solve a regression or probability problem
+
+AI models needed that solve a regression or probability problem
 ### AI Models
 * Regression:
     * Linear Regression & Generalized Linear Model
@@ -104,14 +105,14 @@ Listener, as the name suggests, listens for incoming messages from other compone
     * Generalized Linear Model
     * Neural Networks
 
-### What kind of Data do we need?
+### What data do we need?
 * Regression: Labeled revenue data
 * Probability: Data with leads and customers
 
 ### ML Pipeline
 1. Preprocessing
-2. Dataset split / cross validation
-3. Feature selection
+2. Feature selection
+3. Dataset split / cross validation
 4. Dimensional reduction
 5. Training
 6. Testing / Evaluation
