@@ -19,7 +19,7 @@ don't analyze a certain part of the code with reuse
 **Solution**:
 ```[bash]
 # REUSE-IgnoreStart
-  #CODE
+  ...
 # REUSE-IgnoreEnd
 ```
 
