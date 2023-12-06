@@ -8,6 +8,8 @@
 |**13**| 2024-01-31     | Fabian     |
 |**14**| 2024-02-07     | Felix      |
 
+[Homework - Details + Explanation](https://docs.google.com/document/d/14xj_KeAx0tCbh7b4SJmDOY8tlpWwSrZO_i_XRDVOtk0/edit)
+
 # Process
 1. Create a pre-release based on the dev branch on Tuesday afternoon - ideally this does include all the features, that have been completed this sprint, but it is not the responsibility of the ReleaseManager to ensure that people have actually merged their PullRequests.
 2. RM tests the pre-release to ensure that it is actually runnable
@@ -45,9 +47,9 @@
 
 **13**: Fabian
 * Final team meeting before the demo day
-- [] Finalize user, (technical) design, and build/deploy documentation
+-[] Finalize user, (technical) design, and build/deploy documentation
     * sprint-13/deliverables/{user|design|build}-documentation.pdf
-- [] Clean up and finish final project release plan
+-[] Clean up and finish final project release plan
     * Tab in planning document
 - [] Addition to the regular tag, tag code with final-project release
 
