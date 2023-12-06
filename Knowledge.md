@@ -46,11 +46,27 @@ python pre-commit
 ```
 
 ## Features
+* Existing Website (Pingable, SEO-Score, DNS Lookup)
+* Existing Google Business Entry (using the [Google Places API](https://developers.google.com/maps/documentation/places/web-service?hl=de)
+    * Opening Times
+    * Number, Quality of Ratings
+    * Overall “completeness” of the entry/# of available datapoints
+    * Price category
+    * Phone Number (compare with lead form input)
+    * Website (compare with lead form input)
+    * Number of visitors (estimate revenue from that?)
+    * Product recognition from images
+    * Merchant Category (e.g. cafe, restaurant, retailer, etc.)
+* Performance Indicators (NorthData, some other API)
+    * Revenue (as I understodd, this should be > 5000$/month)
+    * Number of Employees
+    * Bundesanzeiger / Handelsregister (Deutschland API)
 * Popularity: Insta / facebook followers or website ranking on google
 * Business type: google or website extraction (maybe with ChatGPT)
 * Size of business: To categorize leads to decide whether they need to deal with a salesperson or self-direct their solution
 * Business profile
 * Sentiment Analysis: https://arxiv.org/pdf/2307.10234.pdf
+
 
 ## Storage
 * Unique ID for Lead (Felix)?
@@ -70,3 +86,41 @@ python pre-commit
 * RoutingQueue
 
 Listener, as the name suggests, listens for incoming messages from other component, such as BDC, EVP, and enqueues these messages in messageQueue to be “read” and processed. If there are not incoming messages, it is in idle status. messageQueue is, where listened messages are being processed. After each message is processed by messageQueue,it is enqueued in routingQueue, to be routed to corresponding component. Both messageQueue and routingQueue are in idle, if there are no elements in queues. Whole concept of Controller is multi-threaded and asynchronous. While it accepts new incoming messages, it processes messages and at the same time routes some other messages.
+
+## AI
+> `expected value = life-time value of lead x probability of the lead becoming a customer`
+> AI models needed that solve a regression or probability problem
+### AI Models
+* Regression:
+    * Linear Regression & Generalized Linear Model
+    * Decision Trees
+    * Random Forests
+    * Neural Networks
+* Probability:
+    * Naïve Bayes
+    * Logistic Regression
+    * Decision trees
+    * Random Forests
+    * Generalized Linear Model
+    * Neural Networks
+
+### What kind of Data do we need?
+* Regression: Labeled revenue data
+* Probability: Data with leads and customers
+
+### ML Pipeline
+1. Preprocessing
+2. Dataset split / cross validation
+3. Feature selection
+4. Dimensional reduction
+5. Training
+6. Testing / Evaluation
+7. Improve performance
+    * Batch Normalization
+    * Optimizer
+    * L1 / L2 regularization: reduced overfitting by regularize the model
+    * Dropout (NN)
+    * Depth and width (NN)
+    * Initialization techniques (NN: Xavier and He)
+        * He: Layers with ReLu activation
+        * Xavier: Layers with sigmoid activation
