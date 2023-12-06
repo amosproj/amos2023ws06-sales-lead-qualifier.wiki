@@ -64,4 +64,9 @@ python pre-commit
     * Use the data as a input for the model, which is triggered after the creation of the input, and store the results in the model folder
 * Maybe the 3 stage file system as a part of the DB and hide the final decision behind the database abstraction layer (Simon)?
 
+## Control flow (Berkay)
+* Listener
+* MessageQueue
+* RoutingQueue
 
+Listener, as the name suggests, listens for incoming messages from other component, such as BDC, EVP, and enqueues these messages in messageQueue to be “read” and processed. If there are not incoming messages, it is in idle status. messageQueue is, where listened messages are being processed. After each message is processed by messageQueue,it is enqueued in routingQueue, to be routed to corresponding component. Both messageQueue and routingQueue are in idle, if there are no elements in queues. Whole concept of Controller is multi-threaded and asynchronous. While it accepts new incoming messages, it processes messages and at the same time routes some other messages.
