@@ -1,3 +1,13 @@
+**Release Manager**
+|**7**| **2023-12-13** | **Sophie** |
+|----------------|----------------|------------|
+|**9**| 2023-12-20     | Lucca      |
+|**10**| 2024-01-10     | Berkay     |
+|**11**| 2024-01-17     | Ruchita    |
+|**12**| 2024-01-24     | Ahmed      |
+|**13**| 2024-01-31     | Fabian     |
+|**14**| 2024-02-07     | Felix      |
+
 # Process
 1. Create a pre-release based on the dev branch on Tuesday afternoon - ideally this does include all the features, that have been completed this sprint, but it is not the responsibility of the ReleaseManager to ensure that people have actually merged their PullRequests.
 2. RM tests the pre-release to ensure that it is actually runnable
@@ -43,19 +53,7 @@
 
 **14**: Felix
 * NO REGULAR WORK
-- [] Project report
+[] Project report
     * sprint-14/deliverables/project-summary.docx and .pdf
-- [] Project retrospective
+[] Project retrospective
     * sprint-14/deliverables/project-retrospective.pdf
-
-**Release Manager**
-|**7**| **2023-12-13** | **Sophie** |
-|----------------|----------------|------------|
-|**9**| 2023-12-20     | Lucca      |
-|**10**| 2024-01-10     | Berkay     |
-|**11**| 2024-01-17     | Ruchita    |
-|**12**| 2024-01-24     | Ahmed      |
-|**13**| 2024-01-31     | Fabian     |
-|**14**| 2024-02-07     | Felix      |
-
-
