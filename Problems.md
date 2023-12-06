@@ -41,7 +41,7 @@ Google search results are based on the location from which the API is run
 
 # Branch-Management
 ## Divergent branch
-Description: Commits on local and remote are not the same
+Commits on local and remote are not the same
 * **Solution**:
     1. Pull remote changes
     2. Rebase the changes
