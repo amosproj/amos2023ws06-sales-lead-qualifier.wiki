@@ -9,11 +9,11 @@
 4. MFA device = FirstName.LastName like the credential
 5. Re-login
 6. Get access keys:
-6. 1. IAM -> Users -> Your Name -> Access Info -> Scroll to Access Keys
-6. 2. Create new access key (for local development)
-6. 2. 1. Accept the warning
-6. 2. 2. Copy the secret key to your .env file
-6. 2. 3. Don’t add description tags to your key
+    * IAM -> Users -> Your Name -> Access Info -> Scroll to Access Keys
+    * Create new access key (for local development)
+    * Accept the warning
+    * Copy the secret key to your .env file
+    * Don’t add description tags to your key
 
 ## PR Management:
 1. Create PR
