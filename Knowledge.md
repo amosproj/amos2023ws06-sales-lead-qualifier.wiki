@@ -92,18 +92,11 @@ Listener, as the name suggests, listens for incoming messages from other compone
 
 AI models needed that solve a regression or probability problem
 ### AI Models
-* Regression:
-    * Linear Regression & Generalized Linear Model
+* Classification:
     * Decision Trees
-    * Random Forests
+    * Random Forest
     * Neural Networks
-* Probability:
     * Naïve Bayes
-    * Logistic Regression
-    * Decision trees
-    * Random Forests
-    * Generalized Linear Model
-    * Neural Networks
 
 ### What data do we need?
 * Regression: Labeled revenue data
