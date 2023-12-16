@@ -1,12 +1,12 @@
 ***
 **Release Manager**
-|**9**| **2023-12-20** | **Lucca** |
+|**8**| **2023-12-20** | **Lucca** |
 |----------------|----------------|------------|
-|10| 2024-01-10     | Berkay     |
-|11| 2024-01-17     | Ruchita    |
-|12| 2024-01-24     | Ahmed      |
-|13| 2024-01-31     | Fabian     |
-|14| 2024-02-07     | Felix      |
+|9| 2024-01-10     | Berkay     |
+|10| 2024-01-17     | Ruchita    |
+|11| 2024-01-24     | Ahmed      |
+|12| 2024-01-31     | Fabian     |
+|13| 2024-02-07     | Felix      |
 
 [Homework - Details + Explanation](https://docs.google.com/document/d/14xj_KeAx0tCbh7b4SJmDOY8tlpWwSrZO_i_XRDVOtk0/edit)
 
