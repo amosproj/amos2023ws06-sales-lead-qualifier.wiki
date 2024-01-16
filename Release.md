@@ -1,12 +1,12 @@
 ***
 **Release Manager**
 
-|**9**| **2024-01-10**     | **Berkay**     |
+|**10**| **2024-01-17**    | **Felix**    |
 |----------------|----------------|------------|
-|10| 2024-01-17     | Ruchita    |
-|11| 2024-01-24     | Ahmed      |
-|12| 2024-01-31     | Fabian     |
-|13| 2024-02-07     | Felix      |
+|11| 2024-01-24     | Fabian-Paul|
+|12| 2024-01-31     | Sophie     |
+|13| 2024-02-07     | Ahmed     |
+|14| 2024-02-14     | Ruchita    |
 
 [Homework - Details + Explanation](https://docs.google.com/document/d/14xj_KeAx0tCbh7b4SJmDOY8tlpWwSrZO_i_XRDVOtk0/edit)
 
