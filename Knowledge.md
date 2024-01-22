@@ -1,7 +1,3 @@
-## API Keys
-* Google: https://amosproj.slack.com/archives/C061M5ZRJN9/p1699824898640529
-* OPEN AI (Chat GPT): https://amosproj.slack.com/archives/C061M5ZRJN9/p1701246685526949
-
 ## AWS
 1. New password has to be >= 16 char and contain special chars
 2. After changing the password you have to re-login
