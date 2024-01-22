@@ -95,7 +95,7 @@ AI models needed that solve a regression or probability problem
     * Naïve Bayes
 
 ### What data do we need?
-* Regression: Labeled revenue data
+* Classification: Labeled data
 * Probability: Data with leads and customers
 
 ### ML Pipeline
