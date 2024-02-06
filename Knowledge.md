@@ -29,7 +29,7 @@
 * Add reviews / pull requests so others check the code
 * Feature branches with dev instead of main as base
 
-## Testing:
+## Pre-commit:
 ```[bash]
 # If not installed yet
 pip install pre-commit
