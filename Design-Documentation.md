@@ -1,1 +1,1 @@
-Moved to https://github.com/amosproj/amos2023ws06-sales-lead-qualifier/blob/main/Documentation/design-documentation.md
+Moved to [Documentation/design-documentation.md](https://github.com/amosproj/amos2023ws06-sales-lead-qualifier/blob/main/Documentation/design-documentation.md)
