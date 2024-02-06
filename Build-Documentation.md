@@ -28,7 +28,7 @@ In another task, all used packages are tested for their license to ensure that t
 
 If any of these steps fail for a pull request the pull request is blocked from being merged until the corresponding step is fixed.
 
-Furthermore, it is required to install the pre-commit hooks as described here[https://github.com/amosproj/amos2023ws06-sales-lead-qualifier/wiki/Knowledge#pre-commit]. This ensures uniform coding style throughout the project as well as that the software is compliant with the REUSE licensing specifications.
+Furthermore, it is required to install the pre-commit hooks as described [here](https://github.com/amosproj/amos2023ws06-sales-lead-qualifier/wiki/Knowledge#pre-commit). This ensures uniform coding style throughout the project as well as that the software is compliant with the REUSE licensing specifications.
 
 # Running the app
 
