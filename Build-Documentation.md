@@ -22,16 +22,19 @@ pipenv run <COMMAND>
 
 # Build Process
 
-This application is run using a Docker container. For this the `Dockerfile` at root level is used. It copies the Pipfile to the container and installs the deployment environment using pipenv. Afterwards all source code from the `src/`. As the entrypoint the main.py is chosen. Ensure that Docker is installed and that the Docker daemon is running.
+This application is built and tested on every push and pull request creation through Github actions. For this, the `pipenv` environment is installed and then the code style is checked using `flake8`. Finally, the `tests/` directory is executed using `pytest` and a test coverage report is created using `coverage`. The test coverage report can be found in the Github actions output. 
 
-To build the application run
+In another task, all used packages are tested for their license to ensure that the software does not use any copy-left licenses and remains open source and free to use.
+
+If any of these steps fail for a pull request the pull request is blocked from being merged until the corresponding step is fixed.
+
+Furthermore, it is required to install the pre-commit hooks as described here[https://github.com/amosproj/amos2023ws06-sales-lead-qualifier/wiki/Knowledge#pre-commit]. This ensures uniform coding style throughout the project as well as that the software is compliant with the REUSE licensing specifications.
+
+# Running the app
+
+To run the application the `pipenv` environment must be installed and all needed environment variables must be set in the `.env` file. Then the application can be started via
 
 ```[bash]
-./build_app.sh
+pipenv run python src/main.py
 ```
-
-To run the application interactively run
-
-```[bash]
-./run_app.sh
-```
+ 
