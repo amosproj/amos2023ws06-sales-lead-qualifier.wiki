@@ -34,13 +34,6 @@
 * Tag sprint release (Meeting, Wednesday)
 
 ## Irregular
-**12**: Sophie
-* demo day slide (PDF)
-    * landscape PDF of proportions 16:9 (screen size)
-    * sprint-12/deliverables/demo-day-slide.pdf
-* demo day video
-    * sprint-12/deliverables/demo-day-video.mkv
-
 **13**: Ahmed
 * Final team meeting before the demo day
 * Finalize user, (technical) design, and build/deploy documentation
