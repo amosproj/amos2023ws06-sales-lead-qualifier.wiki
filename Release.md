@@ -1,11 +1,7 @@
 ***
 **Release Manager**
 
-|**11**| **2024-01-24**     | **Fabian-Paul**|
-|----------------|----------------|------------|
-|12| 2024-01-31     | Sophie     |
-|13| 2024-02-07     | Ahmed     |
-|14| 2024-02-14     | Ruchita    |
+|**14**| **2024-02-14**     | **Ruchita**    |
 
 [Homework - Details + Explanation](https://docs.google.com/document/d/14xj_KeAx0tCbh7b4SJmDOY8tlpWwSrZO_i_XRDVOtk0/edit)
 
