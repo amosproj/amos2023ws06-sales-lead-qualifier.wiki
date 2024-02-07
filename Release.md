@@ -1,9 +1,7 @@
 ***
 **Release Manager**
 
-|**14**| **2024-02-14**     | **Ruchita**    |
-----------------------------------------------
-|**14**| **2024-02-14**     | **Ruchita**    |
+**14**: **2024-02-14**, **Ruchita**
 
 [Homework - Details + Explanation](https://docs.google.com/document/d/14xj_KeAx0tCbh7b4SJmDOY8tlpWwSrZO_i_XRDVOtk0/edit)
 
