@@ -1,1 +1,1 @@
-Moved to Moved to [Documentation/user-documentation.md](https://github.com/amosproj/amos2023ws06-sales-lead-qualifier/blob/main/Documentation/user-documentation.md)
+Moved to [Documentation/user-documentation.md](https://github.com/amosproj/amos2023ws06-sales-lead-qualifier/blob/main/Documentation/user-documentation.md)
