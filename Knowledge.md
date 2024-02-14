@@ -1,1 +1,1 @@
-Moved to [Documentation/Miscellaneous.md](https://github.com/amosproj/amos2023ws06-sales-lead-qualifier/blob/main/Documentation/Miscellaneous.md)
+Moved to [Documentation/Miscellaneous.md#Knowledge-Base](https://github.com/amosproj/amos2023ws06-sales-lead-qualifier/blob/main/Documentation/Miscellaneous.md#knowledge-base)
